@@ -1,0 +1,61 @@
+#root {
+  text-align: center;
+  font-family: "Lato", sans-serif;
+}
+
+.background-element{
+  height: 100vh;
+  width: 100%;
+  z-index: -1;
+  background: linear-gradient(-15deg, 
+                              #F0E68C 35%,
+                              #dddddb 50%,
+                              #40E0D0 50%,
+                              #40E0D0 100%); 
+  overflow: hidden;
+}
+.window {
+  width: 380px;
+  text-align: start;
+  float: right;
+  padding: 10px;
+  border: 2px dashed black;
+  position: absolute;
+  top: 40%;
+  right: 10%;
+  background-color: azure;
+}
+
+.purchase-info {
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  background-color: black;
+  padding: 5px 15px;
+  color: azure;
+  text-transform: uppercase;
+}
+
+.price{
+  font-size: 32px;
+}
+
+.divider {
+  height: 1px;                 
+  width: 100%;                 
+  background: linear-gradient(
+    to right,
+    rgba(0,0,0,0) 10%,
+    rgba(0,0,0,0.8) 25%,
+    rgba(0,0,0,0.8) 75%,
+    rgba(0,0,0,0) 90%
+  );
+  margin: 16px 0;
+}
+
+.window > h1,
+.window > h3 {
+  text-transform: uppercase;
+}
